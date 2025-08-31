@@ -1,0 +1,10 @@
+﻿  first.cpp
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(41,13): warning C4244: “初始化”: 从“int”转换到“float”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(92,22): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(125,43): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(124,62): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(260,22): warning C4244: “参数”: 从“int”转换到“float”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(438,31): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(624,48): warning C4244: “参数”: 从“const float”转换到“int”，可能丢失数据
+C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\first.cpp(624,40): warning C4244: “参数”: 从“const float”转换到“int”，可能丢失数据
+  watermelon.vcxproj -> C:\Users\John\Desktop\19-20242081405-杨婧\watermelon\x64\Debug\watermelon.exe
